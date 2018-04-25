@@ -1,0 +1,2 @@
+## Introduction
+Working with deep neural networks (DNN): first we train DNN using labeled examples of inputs and desired outputs, then we deploy the DNN to run inference on unknown inputs. This post focuses on making inference for DNNs (convolutional neural networks (CNN) in particular) more efficient on Nvidia GPUs.
